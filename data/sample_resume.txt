@@ -1,0 +1,1 @@
+Python developer with experience in machine learning, pandas, numpy and building APIs using Flask. Interested in deep learning and model building.

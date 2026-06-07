@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Matcher</title>
+</head>
+<body>
+
+    <h1>Resume Job Matcher</h1>
+
+    <form action="/predict" method="POST" enctype="multipart/form-data">
+        <input type="file" name="resume" required>
+        <button type="submit">Match Jobs</button>
+    </form>
+
+    <br>
+
+    {% if tables %}
+        <h2>Top Matches</h2>
+        {{ tables | safe }}
+    {% endif %}
+
+</body>
+</html>
